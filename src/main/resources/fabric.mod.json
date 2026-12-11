@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sunglow",
+  "version": "${version}",
+  "name": "Sun Glow & Cinematic Sun Rays",
+  "description": "Camada visual independente: brilho dourado, raios suaves e lens flare horizontal que acompanham o sol. Nao altera o ceu existente.",
+  "authors": ["CeuRealista"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.ceurealista.sunglow.SunGlowClient"]
+  },
+  "mixins": ["sunglow.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
